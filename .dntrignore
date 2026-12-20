@@ -1,0 +1,4 @@
+# Keep authoring evidence and inert test data out of the proposed archive surface.
+# The archive, when produced, carries the manifest, the icon, and the README (attribution).
+EVIDENCE.md
+fixtures/
